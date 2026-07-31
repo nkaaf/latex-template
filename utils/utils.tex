@@ -1,0 +1,34 @@
+\usepackage{expl3}
+\usepackage{xparse}
+
+\makeatletter
+\newcommand{\newSAVariable}[1]{%
+  \expandafter\newcommand\csname @#1\endcsname{}%
+  \expandafter\newcommand\csname #1\endcsname[1]{%
+    \expandafter\gdef\csname @#1\endcsname{##1}%
+  }%
+}
+\newcommand{\newList}[1]{%
+  \expandafter\newcommand\csname @#1\endcsname{}%
+  \expandafter\newcommand\csname add#1\endcsname[1]{%
+    \expandafter\g@addto@macro\csname @#1\endcsname{##1,}%
+  }%
+  \expandafter\newcommand\csname show#1\endcsname{%
+    \csname @#1\endcsname
+  }%
+}
+\makeatother
+
+\ExplSyntaxOn
+\clist_new:N \l__sa_bib_clist
+\NewDocumentCommand{\loadbiblist}{m}
+{
+  \clist_set:Ne \l__sa_bib_clist { #1 }
+  \clist_map_inline:Nn \l__sa_bib_clist
+  {
+    \tl_if_blank:nF { ##1 } { \addbibresource{##1} }
+  }
+}
+\ExplSyntaxOff
+
+\newList{bib}

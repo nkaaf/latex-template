@@ -1,0 +1,38 @@
+\input{utils/utils}
+\input{variables}
+
+\setcounter{tocdepth}{3}
+\setcounter{secnumdepth}{3}
+
+% General
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% Language-related
+\usepackage[ngerman]{babel}
+\usepackage[babel,english=american, german=quotes]{csquotes}
+
+% Bibliography
+\usepackage[style=numeric,giveninits=false,natbib=true,backend=biber,maxbibnames=99,defernumbers=true,language=autobib,date=long,sorting=none]{biblatex}
+\loadbiblist{\showbib}
+
+% Graphics
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage{graphicx}
+
+% Tables
+\usepackage{booktabs}
+\usepackage{multirow}
+
+% Corporate Design
+\usepackage{eso-pic}
+\usepackage{color}
+
+% Algorithms
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+
+% Code
+\usepackage{minted}

@@ -1,0 +1,25 @@
+{
+    "name": "LaTeX",
+    "image": "mcr.microsoft.com/devcontainers/base:debian",
+    "features": {
+        "ghcr.io/nkaaf/devcontainer-features/latex-texlive:0": {
+            "year": "2026",
+            "scheme": "minimal",
+            "packages": "latexmk latex-bin texcount koma-script babel-german hyphen-german lm pgf algorithms algorithmicx float biblatex infwarerr iftex ltxcmds kvsetkeys l3packages csquotes etexcmds biber eso-pic minted booktabs multirow"
+        },
+        "ghcr.io/devcontainers/features/python:1": {
+            "toolsToInstall": "Pygments"
+        },
+        "ghcr.io/nkaaf/devcontainer-features/package-manager:2": {
+            "packages": "tex-fmt"
+        }
+    },
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "latex-workshop.formatting.latex": "tex-fmt",
+                "latex-workshop.latex.auxDir": "%OUTDIR%/build"
+            }
+        }
+    }
+}

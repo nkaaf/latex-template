@@ -1,0 +1,22 @@
+{
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "1.8.0",
+      "resolved": "ghcr.io/devcontainers/features/python@sha256:fbcad6955caeecc5ad3f7886baf652e25cba5225a6c4c2287c536de2e5607511",
+      "integrity": "sha256:fbcad6955caeecc5ad3f7886baf652e25cba5225a6c4c2287c536de2e5607511"
+    },
+    "ghcr.io/nkaaf/devcontainer-features/latex-texlive:0": {
+      "version": "0.1.1",
+      "resolved": "ghcr.io/nkaaf/devcontainer-features/latex-texlive@sha256:da6c40dba2d65a0588835ffdb60c42af0ccdf3998885280949e22ec0e72e4b74",
+      "integrity": "sha256:da6c40dba2d65a0588835ffdb60c42af0ccdf3998885280949e22ec0e72e4b74",
+      "dependsOn": [
+        "ghcr.io/nkaaf/devcontainer-features/package-manager:2"
+      ]
+    },
+    "ghcr.io/nkaaf/devcontainer-features/package-manager:2": {
+      "version": "2.0.0",
+      "resolved": "ghcr.io/nkaaf/devcontainer-features/package-manager@sha256:0c77ce7c7bd0fe0bba6a41ecfcec15ef24be2fcbc62f9e0d1169b0566df6ce0f",
+      "integrity": "sha256:0c77ce7c7bd0fe0bba6a41ecfcec15ef24be2fcbc62f9e0d1169b0566df6ce0f"
+    }
+  }
+}
